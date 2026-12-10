@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Your Name</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">YN.</a>
+      <nav>
+        <ul id="menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+          <li><button id="themeToggle" title="Toggle theme">🌙</button></li>
+        </ul>
+      </nav>
+      <button id="menuBtn" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="grid-2">
+      <section class="card fade">
+        <h2>Get in Touch</h2>
+        <p>📧 <a href="mailto:yourname@email.com">yourname@email.com</a></p>
+        <p>📞 +91 98765 43210</p>
+        <p>📍 Mysuru, Karnataka, India</p>
+        <p>🔗 <a href="https://github.com/yourusername">GitHub</a> · <a href="https://linkedin.com/in/yourusername">LinkedIn</a></p>
+      </section>
+
+      <section class="card fade">
+        <h2>Send a Message</h2>
+        <form id="contactForm" novalidate>
+          <label for="name">Name</label>
+          <input type="text" id="name" placeholder="Your name">
+          <div class="error" id="nameErr"></div>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="you@example.com">
+          <div class="error" id="emailErr"></div>
+
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" placeholder="Write your message..."></textarea>
+          <div class="error" id="messageErr"></div>
+
+          <br>
+          <button type="submit" class="btn primary">Send</button>
+          <div id="formMsg"></div>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer>© 2026 Your Name · Built with HTML, CSS &amp; JavaScript</footer>
+  <script src="script.js"></script>
+</body>
+</html>

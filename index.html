@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal website of Your Name – Resume and Bio-data">
+  <title>Home | Your Name</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">YN.</a>
+      <nav>
+        <ul id="menu">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><button id="themeToggle" title="Toggle theme">🌙</button></li>
+        </ul>
+      </nav>
+      <button id="menuBtn" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="card hero fade">
+      <div class="avatar">
+        <!-- Replace with your photo: <img src="photo.jpg" alt="Your Name"> -->
+        YN
+      </div>
+      <div>
+        <p>Hello, I'm</p>
+        <h1>Your Name</h1>
+        <p class="role"><span id="typed"></span><span class="cursor">|</span></p>
+        <p>B.E. Computer Science student passionate about building useful web applications and solving real-world problems with code.</p>
+        <br>
+        <a class="btn" href="resume.html">View Resume</a>
+        <a class="btn" href="biodata.html">View Bio-data</a>
+      </div>
+    </section>
+
+    <section class="card fade">
+      <h2>About Me</h2>
+      <p>I am a motivated engineering student with a strong foundation in programming, data structures and web technologies. I enjoy learning new tools, participating in hackathons and working in teams to turn ideas into working products.</p>
+    </section>
+
+    <section class="card fade">
+      <h2>At a Glance</h2>
+      <div class="stats">
+        <div class="stat"><b data-count="8" data-suffix=".5">0</b>CGPA</div>
+        <div class="stat"><b data-count="5" data-suffix="+">0</b>Projects</div>
+        <div class="stat"><b data-count="3" data-suffix="">0</b>Hackathons</div>
+        <div class="stat"><b data-count="4" data-suffix="+">0</b>Certifications</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Your Name · Built with HTML, CSS &amp; JavaScript</footer>
+  <script src="script.js"></script>
+</body>
+</html>
